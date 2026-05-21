@@ -1,0 +1,16 @@
+{
+  "name": "children-quiz-netlify",
+  "version": "1.0.0",
+  "private": true,
+  "description": "儿童节活动趣味问答 Netlify 专用版：一个网址答题 + #admin 后台统计",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo \"No build step required\""
+  },
+  "dependencies": {
+    "@netlify/blobs": "latest"
+  },
+  "devDependencies": {
+    "netlify-cli": "latest"
+  }
+}
